@@ -1,0 +1,585 @@
+
+/* GENERAL STYLING */
+:root {
+    --primary-green: #16a34a;
+    --dark-green: #15803d;
+    --light-green: #dcfce7;
+    --dark: #111827;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--dark);
+}
+
+/* NAVBAR */
+.navbar-brand {
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+.navbar-brand img {
+    display: block;
+    object-fit: contain;
+}
+
+.navbar-brand span {
+    color: var(--primary-green);
+}
+
+.navbar .nav-link {
+    color: white;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: var(--primary-green);
+}
+
+/* HERO SECTION */
+.hero-section {
+    background: linear-gradient(120deg, #111827, #1f2937);
+    color: white;
+    padding: 110px 0;
+}
+
+.hero-tag,
+.section-label {
+    color: var(--primary-green);
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.hero-section h1 {
+    font-size: 55px;
+    font-weight: 800;
+    margin: 20px 0;
+}
+
+.hero-section h1 span {
+    color: var(--primary-green);
+}
+
+.hero-text {
+    color: #d1d5db;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+.hero-icon {
+    background: var(--primary-green);
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+
+.hero-icon i {
+    font-size: 120px;
+    color: white;
+}
+
+/* ABOUT SECTION */
+#about {
+    padding: 80px 0;
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+h2 span {
+    color: var(--primary-green);
+}
+
+.about-text {
+    max-width: 750px;
+    color: #6b7280;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+/* SERVICES SECTION */
+.services-section {
+    background: #f3f4f6;
+}
+
+.service-card {
+    background: white;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 12px;
+    height: 100%;
+    border-bottom: 4px solid transparent;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-bottom-color: var(--primary-green);
+}
+
+.service-card i {
+    font-size: 40px;
+    color: var(--primary-green);
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.service-card h5 {
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #6b7280;
+    line-height: 1.7;
+}
+
+/* SHOP SECTION */
+.shop-card {
+    padding: 40px 25px;
+    background: var(--light-green);
+    border-radius: 12px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.shop-card:hover {
+    transform: translateY(-5px);
+}
+
+.shop-card i {
+    font-size: 45px;
+    color: var(--dark-green);
+    margin-bottom: 15px;
+}
+
+.shop-card h5 {
+    font-weight: bold;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+    background: var(--dark);
+    color: white;
+}
+
+.contact-section p {
+    color: #d1d5db;
+    margin: 15px 0;
+}
+
+.contact-section i {
+    color: var(--primary-green);
+    margin-right: 8px;
+}
+
+/* BUTTONS */
+.btn-success {
+    background: var(--primary-green);
+    border-color: var(--primary-green);
+}
+
+.btn-success:hover {
+    background: var(--dark-green);
+    border-color: var(--dark-green);
+}
+
+/* FOOTER */
+footer {
+    background: #030712 !important;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+
+    .hero-section {
+        padding: 75px 0;
+        text-align: center;
+    }
+
+    .hero-section h1 {
+        font-size: 38px;
+    }
+
+    .hero-text {
+        font-size: 16px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-icon {
+        width: 180px;
+        height: 180px;
+    }
+
+    .hero-icon i {
+        font-size: 85px;
+    }
+
+    h2 {
+        font-size: 29px;
+    }
+
+    .hero-section .btn {
+        margin: 5px;
+    }
+}
+/* FLOATING WHATSAPP BUTTON */
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 25px;
+    right: 25px;
+    background: #25d366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+.whatsapp-float:hover {
+    background: #128c7e;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* PRODUCT SHOWCASE */
+
+.shop-section {
+    background: #f9fafb;
+}
+
+.product-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    height: 100%;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.product-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 22px;
+}
+
+.product-info h5 {
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.product-info p {
+    color: #6b7280;
+    min-height: 50px;
+    line-height: 1.6;
+}
+
+.product-info .btn {
+    border-radius: 25px;
+    padding: 8px 20px;
+}
+
+/* CONTACT CARDS */
+.contact-card {
+    background: #ffffff;
+    border-radius: 15px;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.contact-card:hover {
+    transform: translateY(-7px);
+}
+
+.contact-card i {
+    font-size: 38px;
+    color: #16a34a;
+    margin-bottom: 15px;
+}
+
+.contact-card h5 {
+    font-weight: bold;
+    color: #111827;
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    color: #6b7280;
+    min-height: 48px;
+    line-height: 1.6;
+}
+
+.contact-card .btn {
+    border-radius: 25px;
+    padding: 9px 22px;
+}
+
+/* GOOGLE MAP */
+.map-container {
+    background: #111827;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.map-container iframe {
+    border-radius: 12px;
+    display: block;
+}
+
+/* UPDATED SERVICES SECTION */
+.services-section {
+    background: #f9fafb;
+}
+
+.service-card {
+    background: #ffffff;
+    border-radius: 15px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    border-color: #16a34a;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.service-card i {
+    font-size: 40px;
+    color: #16a34a;
+    display: inline-block;
+    margin-bottom: 18px;
+}
+
+.service-card h5 {
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #111827;
+}
+
+.service-card p {
+    color: #6b7280;
+    line-height: 1.7;
+}
+
+/* WHY CHOOSE TRC TECH */
+.why-us-section {
+    background: #ffffff;
+}
+
+.why-card {
+    background: #f9fafb;
+    border-radius: 15px;
+    border: 1px solid #e5e7eb;
+    transition: 0.3s ease;
+}
+
+.why-card:hover {
+    transform: translateY(-7px);
+    border-color: #16a34a;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.why-card i {
+    font-size: 42px;
+    color: #16a34a;
+    margin-bottom: 18px;
+    display: inline-block;
+}
+
+.why-card h5 {
+    font-weight: bold;
+    color: #111827;
+    margin-bottom: 12px;
+}
+
+.why-card p {
+    color: #6b7280;
+    line-height: 1.7;
+}
+
+/* ANNOUNCEMENTS SECTION */
+.announcements-section {
+    background: #f9fafb;
+}
+
+.announcement-label {
+    background: #dcfce7;
+    color: #15803d;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.announcement-card {
+    background: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+.announcement-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+}
+
+.announcement-icon {
+    background: #dcfce7;
+    padding: 25px;
+    text-align: center;
+}
+
+.announcement-icon i {
+    font-size: 45px;
+    color: #16a34a;
+}
+
+.announcement-content {
+    padding: 25px;
+}
+
+.announcement-tag {
+    color: #16a34a;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.announcement-content h5 {
+    font-weight: bold;
+    margin: 12px 0;
+    color: #111827;
+}
+
+.announcement-content p {
+    color: #6b7280;
+    line-height: 1.7;
+    min-height: 100px;
+}
+
+.announcement-content a {
+    color: #15803d;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.announcement-content a:hover {
+    color: #16a34a;
+}
+
+/* PROFESSIONAL FOOTER */
+.trc-footer {
+    background: #111827;
+    color: #d1d5db;
+}
+
+.footer-brand {
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.footer-brand span {
+    color: #16a34a;
+}
+
+.trc-footer h5 {
+    color: #ffffff;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.trc-footer p {
+    line-height: 1.8;
+}
+
+.trc-footer i {
+    color: #16a34a;
+    margin-right: 8px;
+}
+
+.trc-footer a {
+    color: #d1d5db;
+    text-decoration: none;
+}
+
+.trc-footer a:hover {
+    color: #16a34a;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-whatsapp {
+    display: inline-block;
+    background: #16a34a;
+    color: #ffffff !important;
+    padding: 10px 20px;
+    border-radius: 25px;
+    margin-top: 10px;
+}
+
+.footer-whatsapp:hover {
+    background: #15803d;
+}
+
+.footer-divider {
+    border-color: #4b5563;
+    margin: 35px 0 20px;
+}
+
+.trc-footer small {
+    color: #9ca3af;
+}
